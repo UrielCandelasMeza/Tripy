@@ -1,0 +1,6 @@
+[submodule "java_server"]
+	path = java_server
+	url = https://github.com/UrielCandelasMeza/TripyRE_Backend_SpringBoot.git
+[submodule "client"]
+	path = client
+	url = https://github.com/UrielCandelasMeza/TripyRE_Web.git
